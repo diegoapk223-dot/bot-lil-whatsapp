@@ -2,7 +2,8 @@ import makeWASocket, { DisconnectReason, useMultiFileAuthState, downloadMediaMes
 import pino from 'pino';
 import qrcode from 'qrcode-terminal';
 import ffmpegPath from 'ffmpeg-static';
-import ffprobePath from 'ffprobe-static';
+import ffprobe from 'ffprobe-static';
+const ffprobePath = ffprobe.path;
 import { spawn } from 'node:child_process';
 import { promisify } from 'node:util';
 import fs from 'node:fs/promises';
