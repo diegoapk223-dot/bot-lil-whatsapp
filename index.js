@@ -173,7 +173,7 @@ async function startBot() {
   sock.ev.on('messages.upsert', async ({messages,type}) => {
     if (type !== 'notify') return;
     for (const message of messages) {
-      if (!message?.message || message.key.fromMe) continue;
+      if (!message?.message) continue;
       const chatId = message.key.remoteJid;
       if (!chatId?.endsWith('@g.us')) continue;
       const content = unwrap(message);
